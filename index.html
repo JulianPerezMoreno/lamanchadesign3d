@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mancha Design 3D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Mancha Design 3D</h1>
+    <nav>
+      <button onclick="toggleCart()">🛒 Carrito (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main id="product-list">
+    <!-- Productos se insertan dinámicamente -->
+  </main>
+
+  <aside id="cart" class="hidden">
+    <h2>Tu carrito</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: €<span id="cart-total">0</span></p>
+    <button onclick="checkout()">Finalizar compra</button>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
